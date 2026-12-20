@@ -30,7 +30,7 @@ This file points language models and other automated agents to the main project-
 ## Primary pages
 - [Home](https://www.sobhabiopolis.co.in/): Project overview and links to key sections.
 - [Price](https://www.sobhabiopolis.co.in/price): Indicative apartment prices and configurations.
-- [Floor plan](https://www.sobhabiopolis.co.in/floor-plan): Proposed apartment types, sizes and floor-plan information.
+- [Floor plans](https://www.sobhabiopolis.co.in/floor-plans): Proposed apartment types, sizes and floor-plan information.
 - [Master plan](https://www.sobhabiopolis.co.in/master-plan): Township layout, blocks, towers and wings.
 - [Location](https://www.sobhabiopolis.co.in/location): Ambalipura–Sarjapur Road, Mullur location and connectivity information.
 - [Amenities](https://www.sobhabiopolis.co.in/amenities): Information about proposed shared and lifestyle facilities.

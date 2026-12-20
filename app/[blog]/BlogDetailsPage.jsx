@@ -36,7 +36,7 @@ const INTERNAL_LINK_TARGETS = [
   { href: "/contact", pattern: /\bcontact\s+(?:us|the team|page)\b/i },
   { href: "/about", pattern: /\babout\s+(?:the\s+)?Sobha Biopolis\b/i },
   { href: "/master-plan", pattern: /\bmaster plan\b/i },
-  { href: "/floor-plan", pattern: /\bfloor plans?\b/i },
+  { href: "/floor-plans", pattern: /\bfloor plans?\b/i },
   { href: "/amenities", pattern: /\bamenities\b/i },
   { href: "/location", pattern: /\b(?:project\s+)?location\b/i },
   { href: "/price", pattern: /\b(?:price list|prices?|pricing)\b/i },

@@ -172,7 +172,7 @@ export default function FloorPlanSection() {
   <h3 className="text-xl font-bold">Core Design: Space Planning and Functionality</h3>
 
   <p>
-    The Sobha Biopolis floor plans offer seven configurations designed around different household requirements. The range of super built-up areas allows buyers to compare apartment sizes and select a layout based on their family size, preferred room arrangements and space requirements.
+    Sobha Biopolis floor plans offer seven configurations designed around different household requirements. The range of super built-up areas allows buyers to compare apartment sizes and select a layout based on their family size, preferred room arrangements and space requirements.
   </p>
 
   <p>

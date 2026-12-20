@@ -28,15 +28,11 @@ export default async function sitemap() {
   const staticPages = [
     "",
     "/price",
-    "/floor-plan",
+    "/floor-plans",
     "/location",
     "/master-plan",
     "/amenities",
-    "/about",
     "/bangalore",
-    "/contact",
-    "/privacy-policy",
-    "/disclaimer",
   ].map((path) => ({
     url: `${baseUrl}${path}`,
     lastModified: new Date(),

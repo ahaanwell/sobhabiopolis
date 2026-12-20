@@ -67,7 +67,7 @@ export default function MasterPlanSection() {
   <h3 className="text-xl font-bold">Master Plan Layout: Zone Identification</h3>
 
   <p>
-    The Sobha Biopolis master plan brings together residential buildings, recreational infrastructure, landscaped areas and parking facilities across its 27.64-acre site. The following table identifies the major development components based on the available project details.
+    Sobha Biopolis master plan brings together residential buildings, recreational infrastructure, landscaped areas and parking facilities across its 27.64-acre site. The following table identifies the major development components based on the available project details.
   </p>
 
   <div className="overflow-x-auto">

@@ -48,7 +48,7 @@ export default function AmenitiesSection() {
   <h3 className="text-xl font-bold">The Clubhouse: A Dedicated Lifestyle Hub</h3>
 
   <p>
-    The clubhouse building is a separate component of the Sobha Biopolis master plan, planned to provide residents with dedicated indoor recreational and social spaces.
+    The clubhouse building is a separate component of Sobha Biopolis master plan, planned to provide residents with dedicated indoor recreational and social spaces.
   </p>
 
   <ul className="list-disc space-y-2 pl-6">
@@ -93,7 +93,7 @@ export default function AmenitiesSection() {
   <h3 className="text-xl font-bold">Green Spaces and Outdoor Recreation</h3>
 
   <p>
-    One of the notable features of the Sobha Biopolis master plan is its proposed green belt of approximately 4.73 hectares, equivalent to around 11.7 acres. These landscaped areas contribute to the overall residential environment and provide opportunities for outdoor recreation.
+    One of the notable features of Sobha Biopolis master plan is its proposed green belt of approximately 4.73 hectares, equivalent to around 11.7 acres. These landscaped areas contribute to the overall residential environment and provide opportunities for outdoor recreation.
   </p>
 
   <ul className="list-disc space-y-2 pl-6">

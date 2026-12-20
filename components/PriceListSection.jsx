@@ -32,7 +32,7 @@ export default function PriceListSection() {
         <div className="w-full h-px bg-gray-200 mb-6" />
         <div className="space-y-6 text-gray-800 mb-6">
   <p>
-    The <strong><a href="https://www.sobhabiopolis.co.in/price" className="text-blue-800">Sobha Biopolis Price</a></strong> ranges from <strong>₹1.27 Crores to ₹4.08 Crores</strong> across seven apartment configurations. The starting price for a 1 BHK apartment is ₹1.27 Cr, while 2 BHK Luxe and Grande apartments start at ₹1.83 Cr and ₹2.04 Cr, respectively. The 3 BHK Luxe starts at ₹2.64 Cr, and the 3 BHK Grande starts at ₹3.06 Cr. The 4 BHK Luxe and Grande apartments are priced from ₹3.66 Cr and ₹4.08 Cr onwards. The final apartment cost depends on the selected configuration, floor level, applicable charges and other project-specific factors.
+    <strong><a href="https://www.sobhabiopolis.co.in/price" className="text-blue-800">Sobha Biopolis Price</a></strong> ranges from <strong>₹1.27 Crores to ₹4.08 Crores</strong> across seven apartment configurations. The starting price for a 1 BHK apartment is ₹1.27 Cr, while 2 BHK Luxe and Grande apartments start at ₹1.83 Cr and ₹2.04 Cr, respectively. The 3 BHK Luxe starts at ₹2.64 Cr, and the 3 BHK Grande starts at ₹3.06 Cr. The 4 BHK Luxe and Grande apartments are priced from ₹3.66 Cr and ₹4.08 Cr onwards. The final apartment cost depends on the selected configuration, floor level, applicable charges and other project-specific factors.
   </p>
 
   <p>
@@ -209,7 +209,7 @@ export default function PriceListSection() {
   <h3 className="text-xl font-bold">Payment Plan, Maintenance Charges and Cost Sheet Details</h3>
 
   <p>
-    The <strong>Sobha Biopolis Payment Plan</strong> follows a construction-linked payment structure. Buyers can pay in stages based on the booking process, sale agreement, construction progress and possession. The proposed payment schedule is divided into four major payment stages, with 70% of the apartment cost distributed across 15 construction-linked milestones.
+    <strong>Sobha Biopolis Payment Plan</strong> follows a construction-linked payment structure. Buyers can pay in stages based on the booking process, sale agreement, construction progress and possession. The proposed payment schedule is divided into four major payment stages, with 70% of the apartment cost distributed across 15 construction-linked milestones.
   </p>
 
   <div className="overflow-x-auto">
@@ -327,13 +327,13 @@ export default function PriceListSection() {
   </p>
 
   <p>
-    The <strong>Sobha Biopolis Cost Sheet</strong> will provide buyers with a detailed calculation of the total apartment purchase price, including the base price, applicable taxes, parking, utilities, clubhouse charges and other costs wherever applicable.
+    <strong>Sobha Biopolis Cost Sheet</strong> will provide buyers with a detailed calculation of the total apartment purchase price, including the base price, applicable taxes, parking, utilities, clubhouse charges and other costs wherever applicable.
   </p>
 
   <h3 className="text-xl font-bold">Sobha Biopolis Maintenance Charges</h3>
 
   <p>
-    The <strong>Sobha Biopolis Maintenance Charges</strong> will cover the ongoing expenses involved in managing and maintaining the residential community after handover. These charges generally contribute towards the upkeep of common facilities, landscaped areas, security arrangements, lifts, utilities and shared infrastructure.
+    <strong>Sobha Biopolis Maintenance Charges</strong> will cover the ongoing expenses involved in managing and maintaining the residential community after handover. These charges generally contribute towards the upkeep of common facilities, landscaped areas, security arrangements, lifts, utilities and shared infrastructure.
   </p>
 
   <p>

@@ -211,7 +211,7 @@ export default function ProjectHighlights() {
   <h3 className="text-xl font-bold">RERA</h3>
 
   <p>
-    The <strong>Sobha Biopolis RERA</strong> registration details are currently to be confirmed. As the project is in its pre-launch stage, buyers should verify the Karnataka RERA registration number, approved project plans, building permissions and other statutory documents before making a booking or financial commitment. The final RERA details should be checked against the Karnataka RERA website and official project documentation once available.
+    <strong>Sobha Biopolis RERA</strong> registration details are currently to be confirmed. As the project is in its pre-launch stage, buyers should verify the Karnataka RERA registration number, approved project plans, building permissions and other statutory documents before making a booking or financial commitment. The final RERA details should be checked against the Karnataka RERA website and official project documentation once available.
   </p>
 
   <h3 className="text-xl font-bold">Reviews</h3>
@@ -223,13 +223,13 @@ export default function ProjectHighlights() {
   <h3 className="text-xl font-bold">Brochure</h3>
 
   <p>
-    The <strong>Sobha Biopolis Brochure</strong> is an important resource for buyers looking for detailed information about the proposed residential development. It is expected to cover the project master plan, building layouts, apartment floor plans, specifications, amenities, location advantages and other development details. Interested buyers should refer to the latest available brochure and verify all specifications with the developer before booking.
+    <strong>Sobha Biopolis Brochure</strong> is an important resource for buyers looking for detailed information about the proposed residential development. It is expected to cover the project master plan, building layouts, apartment floor plans, specifications, amenities, location advantages and other development details. Interested buyers should refer to the latest available brochure and verify all specifications with the developer before booking.
   </p>
 
   <h3 className="text-xl font-bold">EOI (Expression of Interest)</h3>
 
   <p>
-    The <strong>Sobha Biopolis EOI (Expression of Interest)</strong> allows prospective buyers to register their interest in the project ahead of the official launch. Buyers can submit a refundable EOI amount to express their preference for an apartment configuration and participate in the early booking process.
+    <strong>Sobha Biopolis EOI (Expression of Interest)</strong> allows prospective buyers to register their interest in the project ahead of the official launch. Buyers can submit a refundable EOI amount to express their preference for an apartment configuration and participate in the early booking process.
   </p>
 
   <ul className="list-disc space-y-2 pl-6">
@@ -243,7 +243,7 @@ export default function ProjectHighlights() {
   <h3 className="text-xl font-bold">Payment Plan</h3>
 
   <p>
-    The <strong>Sobha Biopolis Payment Plan</strong> follows a construction-linked payment structure, allowing buyers to pay for their apartments across different stages of the development. The proposed payment schedule is divided into booking, agreement, construction and possession milestones.
+    <strong>Sobha Biopolis Payment Plan</strong> follows a construction-linked payment structure, allowing buyers to pay for their apartments across different stages of the development. The proposed payment schedule is divided into booking, agreement, construction and possession milestones.
   </p>
 
   <ul className="list-disc space-y-2 pl-6">

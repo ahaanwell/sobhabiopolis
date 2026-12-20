@@ -63,7 +63,7 @@ export const metadata = {
   publisher: SITE_NAME,
   category: "Real Estate",
   verification: {
-    google: "jfQkn0fChTPcvsfH3VQRtpAmuU6W3vqQcEBTTuF0NbM",
+    google: "XKm11jr0joMQ5J6h8tEZ-tWe3-a21JdVKwS6AKML0vI",
   },
 };
 

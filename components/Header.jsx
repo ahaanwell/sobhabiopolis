@@ -17,7 +17,7 @@ export default function Header() {
   const navLinks = [
     { name: "Home", link: "/" },
     { name: "Price", link: "/price" },
-    { name: "Floor Plan", link: "/floor-plan" },
+    { name: "Floor Plan", link: "/floor-plans" },
     { name: "Master Plan", link: "/master-plan" },
     { name: "Location", link: "/location" },
     { name: "Amenities", link: "/amenities" },
