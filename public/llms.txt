@@ -1,0 +1,43 @@
+# Sobha Biopolis - llms.txt
+
+Updated: 2026-12-20
+Primary host: https://www.sobhabiopolis.co.in
+Sitemap: https://www.sobhabiopolis.co.in/sitemap.xml
+
+## Purpose
+This file points language models and other automated agents to the main project-information pages on this website. It is a curated guide, not a complete list of the site's pages or blog articles.
+
+## Project summary
+- Project: Sobha Biopolis | Sarjapur Road, Mullur | 1 - 4 BHK from ₹1.27 Cr* Onwards.
+- Developer: SOBHA Limited.
+- Status: Pre-launch; proposed launch is scheduled for Q1 2027.
+- Land area: 27.64 acres.
+- Homes: 1, 2, 3 and 4 BHK apartments across 3 residential buildings with 11 wings.
+- Development scale: 2,285 apartments.
+- Apartment sizes: 1,071 to 3,429 sq. ft.
+- Starting price: ₹1.27 crore onwards for a 1 BHK apartment. Final prices and availability are indicative and should be confirmed.
+- Location: Ambalipura–Sarjapur Road, near Kodathi, opposite Wipro SEZ, Mullur, Bengaluru, Karnataka 560035.
+- RERA: Registration details are listed as to be confirmed. Verify current registration and approvals with the Karnataka RERA authority and official project documents.
+- Possession: Stated possession date is 30 June 2030. Verify formal completion and possession commitments in official documents.
+- Building heights: Building 1 is described as 2 basements + ground + 29 floors; Buildings 2 and 3 are described as 2 basements + ground + 27 floors each.
+- Amenities and technical specifications: Refer to the relevant pages and confirm proposed facilities, materials and features against the latest official documentation.
+
+## Use guidance
+- Treat project details, prices, approvals and timelines as provisional unless confirmed by current official documents.
+- Prefer the pages below for core project information. The website also publishes blog and area-guide pages, which are intentionally not listed here.
+- Cite the relevant page directly using its canonical URL.
+
+## Primary pages
+- [Home](https://www.sobhabiopolis.co.in/): Project overview and links to key sections.
+- [Price](https://www.sobhabiopolis.co.in/price): Indicative apartment prices and configurations.
+- [Floor plan](https://www.sobhabiopolis.co.in/floor-plan): Proposed apartment types, sizes and floor-plan information.
+- [Master plan](https://www.sobhabiopolis.co.in/master-plan): Township layout, blocks, towers and wings.
+- [Location](https://www.sobhabiopolis.co.in/location): Ambalipura–Sarjapur Road, Mullur location and connectivity information.
+- [Amenities](https://www.sobhabiopolis.co.in/amenities): Information about proposed shared and lifestyle facilities.
+
+## Legal
+Legal pages are not currently listed among the site's active primary routes.
+
+## Further information
+- [XML sitemap](https://www.sobhabiopolis.co.in/sitemap.xml)
+- [Robots.txt](https://www.sobhabiopolis.co.in/robots.txt)
