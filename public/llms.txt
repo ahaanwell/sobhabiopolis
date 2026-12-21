@@ -1,6 +1,6 @@
 # Sobha Biopolis - llms.txt
 
-Updated: 2026-12-20
+Updated: 2026-12-22
 Primary host: https://www.sobhabiopolis.co.in
 Sitemap: https://www.sobhabiopolis.co.in/sitemap.xml
 
@@ -34,9 +34,13 @@ This file points language models and other automated agents to the main project-
 - [Master plan](https://www.sobhabiopolis.co.in/master-plan): Township layout, blocks, towers and wings.
 - [Location](https://www.sobhabiopolis.co.in/location): Ambalipura–Sarjapur Road, Mullur location and connectivity information.
 - [Amenities](https://www.sobhabiopolis.co.in/amenities): Information about proposed shared and lifestyle facilities.
+- [Bangalore](https://www.sobhabiopolis.co.in/bangalore): Information about other Sobha projects and residential areas in Bangalore.
+- [About](https://www.sobhabiopolis.co.in/about): Overview of the website and Sobha Biopolis project information.
+- [Contact](https://www.sobhabiopolis.co.in/contact): Enquiry and site visit information.
 
 ## Legal
-Legal pages are not currently listed among the site's active primary routes.
+- [Privacy policy](https://www.sobhabiopolis.co.in/privacy-policy): Information about website data collection and privacy practices.
+- [Disclaimer](https://www.sobhabiopolis.co.in/disclaimer): Project information, image, price and verification disclaimer.
 
 ## Further information
 - [XML sitemap](https://www.sobhabiopolis.co.in/sitemap.xml)

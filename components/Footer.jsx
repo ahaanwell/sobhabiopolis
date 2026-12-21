@@ -2,11 +2,10 @@ import Link from "next/link";
 import { FaFacebookF, FaInstagram, FaLinkedinIn, FaTwitter, FaYoutube } from "react-icons/fa";
 
 const footerLinks = [
-  { name: "About", link: "/#" },
-  { name: "Bangalore", link: "/#" },
-  { name: "Contact", link: "/#" },
-  { name: "Privacy Policy", link: "/#" },
-  { name: "Disclaimer", link: "/#" },
+  { name: "About", link: "/about" },
+  { name: "Contact", link: "/contact" },
+  { name: "Privacy Policy", link: "/privacy-policy" },
+  { name: "Disclaimer", link: "/disclaimer" },
 ];
 
 export default function Footer() {
@@ -16,21 +15,14 @@ export default function Footer() {
 
         <div className="lg:px-6">
           <p className="text-xs text-gray-700 leading-relaxed">
-            <Link href="/#" className="font-medium hover:text-primary">Disclaimer</Link> : Please be advised that this website
-            is not an official site and serves solely as an informational portal managed by a RERA
-            authorized real estate agent. It does not constitute an offer or guarantee of any
-            services. The prices displayed on this website are subject to change without prior
-            notice, and the availability of properties cannot be guaranteed. The images showcased
-            on this website are for representational purposes only and may not accurately reflect
-            the actual properties. We may share your data with Real Estate Regulatory Authority
-            (RERA) registered Developers for further processing as necessary. Additionally, we may
-            send updates and information to the mobile number or email address registered with us.
-            All rights reserved. The content, design, and information on this website are protected
-            by copyright and other intellectual property rights. Any unauthorized use or
-            reproduction of the content may violate applicable laws. For accurate and up-to-date
-            information regarding services, pricing, availability, and any other details, it is
-            recommended to contact us directly through the provided contact information on this
-            website. Thank you for visiting our website.
+            <Link href="/disclaimer" className="font-medium hover:text-primary">Disclaimer</Link>:
+            {" "}This website provides general information about Sobha Biopolis and is not
+            the official developer website. Project details, prices, images, plans,
+            availability and possession timelines are indicative and may change.
+            Images may be illustrative. Buyers should independently verify RERA
+            registration, approvals, specifications and all final terms with the
+            developer or authorised sales team before booking. Enquiry information
+            may be used to respond to requests and provide project updates.
           </p>
         </div>
 

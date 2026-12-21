@@ -3,9 +3,9 @@ import { IMAGES, JsonLd, buildMetadata, pageSchema } from "@/lib/seo";
 import LocationPage from "./LocationPage";
 
 const PATH = "/location";
-const TITLE = "Sobha Biopolis Location | Ambalipura–Sarjapur Road, Bengaluru";
+const TITLE = "Sobha Biopolis Location – Address, Connectivity & Nearby Places";
 const DESCRIPTION =
-  "Explore Sobha Biopolis at Ambalipura–Sarjapur Road, near Kodathi, opposite Wipro SEZ, Mullur, Bengaluru – 560035.";
+  "Explore Sobha Biopolis location in Mullur, Sarjapur Road, with its address, road connectivity, nearby IT parks, schools, hospitals, malls and metro access.";
 
 export const metadata = buildMetadata({
   title: TITLE,

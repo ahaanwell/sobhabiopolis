@@ -22,6 +22,7 @@ export default function Header() {
     { name: "Location", link: "/location" },
     { name: "Amenities", link: "/amenities" },
     { name: "Gallery", link: "/#gallery" },
+    { name: "Contact", link: "/contact" },
   ];
 
   const whatsappLink = "https://wa.me/+918317452005?text=Hi!%20I%27m%20Interested%20In%20Sobha%20Biopolis.%20Please%20Share%20Details.";

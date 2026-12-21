@@ -3,9 +3,9 @@ import { IMAGES, JsonLd, buildMetadata, pageSchema } from "@/lib/seo";
 import MasterPlanPage from "./MasterPlanPage";
 
 const PATH = "/master-plan";
-const TITLE = "Sobha Biopolis Master Plan | 27.64-Acre Layout";
+const TITLE = "Sobha Biopolis Master Plan, Apartment Layout, Price and Sizes";
 const DESCRIPTION =
-  "Explore the supplied Sobha Biopolis project details: 27.64 acres, 3 buildings, 11 wings and 2,285 apartments.";
+  "Explore the Sobha Biopolis master plan, 1–4 BHK apartment sizes and prices, tower layout, open spaces and amenities at Mullur, Sarjapur Road.";
 
 export const metadata = buildMetadata({
   title: TITLE,

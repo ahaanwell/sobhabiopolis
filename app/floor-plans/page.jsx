@@ -3,9 +3,9 @@ import { IMAGES, JsonLd, buildMetadata, pageSchema } from "@/lib/seo";
 import FloorPlanPage from "./FloorPlanPage";
 
 const PATH = "/floor-plans";
-const TITLE = "Sobha Biopolis Floor Plans & Sizes | 1–4 BHK";
+const TITLE = "Sobha Biopolis Floor Plans, Sizes and Prices – 1 to 4 BHK";
 const DESCRIPTION =
-  "Explore the supplied Sobha Biopolis 1, 2, 3 and 4 BHK super built-up areas, ranging from 1,071 to 3,429 sq. ft.";
+  "Explore Sobha Biopolis floor plans, apartment sizes and prices in Mullur, Sarjapur Road. Compare 1, 2, 3 and 4 BHK layouts and starting costs.";
 
 export const metadata = buildMetadata({
   title: TITLE,

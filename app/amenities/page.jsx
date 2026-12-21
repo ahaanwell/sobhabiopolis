@@ -3,9 +3,9 @@ import { IMAGES, JsonLd, buildMetadata, pageSchema } from "@/lib/seo";
 import AmenitiesPage from "./AmenitiesPage";
 
 const PATH = "/amenities";
-const TITLE = "Sobha Biopolis Amenities | Mullur, Bengaluru";
+const TITLE = "Sobha Biopolis Amenities – Clubhouse, Pool, Sports and Parks";
 const DESCRIPTION =
-  "Explore Sobha Biopolis project details at Ambalipura–Sarjapur Road, Mullur, Bengaluru. Verify the current amenity schedule with the developer.";
+  "Explore Sobha Biopolis amenities and apartment prices at Mullur, Sarjapur Road. Check 1–4 BHK costs, swimming pools, sports courts and green spaces.";
 
 export const metadata = buildMetadata({
   title: TITLE,

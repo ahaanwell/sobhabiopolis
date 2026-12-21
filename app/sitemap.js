@@ -32,7 +32,10 @@ export default async function sitemap() {
     "/location",
     "/master-plan",
     "/amenities",
-    "/bangalore",
+    "/contact",
+    "/about",
+    "/privacy-policy",
+    "/disclaimer",
   ].map((path) => ({
     url: `${baseUrl}${path}`,
     lastModified: new Date(),

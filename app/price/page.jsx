@@ -3,9 +3,9 @@ import { IMAGES, JsonLd, buildMetadata, pageSchema } from "@/lib/seo";
 import PricePage from "./PricePage";
 
 const PATH = "/price";
-const TITLE = "Sobha Biopolis Price List | 1, 2, 3 & 4 BHK Prices";
+const TITLE = "Sobha Biopolis Price – 1, 2, 3 & 4 BHK Apartment Cost";
 const DESCRIPTION =
-  "Explore Sobha Biopolis unit prices and super built-up areas for 1, 2, 3 and 4 BHK homes in Mullur, Bengaluru.";
+  "Explore Sobha Biopolis price details, apartment configurations, cost sheet, payment plan and buying expenses at Mullur, Sarjapur Road, Bangalore.";
 
 export const metadata = buildMetadata({
   title: TITLE,
